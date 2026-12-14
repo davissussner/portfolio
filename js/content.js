@@ -130,8 +130,9 @@ window.CONTENT = {
       groups: [
         {
           title: "Video",
-          text: "Since relaunching in 2024, the Tampa office's employee-led Sustainability Stewards Program has become a model for how local offices build sustainability programs that benefit employees and communities. I edited the full YouTube feature and the social cut, plus short-form culture video for LinkedIn.",
+          text: "Features for the HDR Foundation and HDR's channels. For the HDR Canada Fund, I made a feature on Pedal Foundation, a Vancouver nonprofit that gives free bikes to people facing financial barriers, told through HDR architect and volunteer Ryan Pendleton. For the Tampa office's employee-led Sustainability Stewards Program, I edited the full YouTube feature and the social cut, plus short-form culture video for LinkedIn.",
           media: [
+            { type: "embed", url: "https://www.youtube.com/watch?v=bAb5OEg_LGA", poster: "https://i.ytimg.com/vi/bAb5OEg_LGA/maxresdefault.jpg", caption: "HDR Canada Fund: Pedal Foundation · YouTube · November 2026", wide: true },
             { type: "embed", url: "https://www.youtube.com/watch?v=5NISDiHJ6L0", poster: "https://i.ytimg.com/vi/5NISDiHJ6L0/maxresdefault.jpg", caption: "Our Tampa Sustainability Stewards · YouTube · August 2026", wide: true },
           ],
         },
@@ -343,7 +344,7 @@ window.CONTENT = {
       {
         title: "Corporate Communications Intern", org: "HDR · Omaha, NE", dates: "May 2026–Present",
         points: [
-          "Edit and produce video for the HDR Foundation, HDR's employee-funded philanthropy, including the Tampa Sustainability Stewards feature",
+          "Edit and produce video for the HDR Foundation, HDR's employee-funded philanthropy, including the Tampa Sustainability Stewards and HDR Canada Fund Pedal Foundation features",
           "Create employee culture stories, event coverage and short-form social video; ran camera for an architecture event",
           "Edit podcast audio and cut promotional clips for social channels",
           "Write social posts, web and project stories, internal communications, and video and podcast scripts",
