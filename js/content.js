@@ -174,7 +174,7 @@ window.CONTENT = {
         blurb: "A compliment chain across campus, and the brand, interviews and site behind it.",
         assets: [
           "assets/img/ripple/video-poster.jpg",
-          { src: "assets/img/ripple/logo-mark.jpg", fit: "contain", bg: "#ffffff" },
+          { text: "“I love the cowboy boots!”", note: "Received by Jonas" },
           { text: "“Your smile is very contagious!”", note: "Received by Meleah" },
           { src: "assets/img/ripple/banner.jpg", pos: "center 40%" },
         ],
@@ -195,8 +195,8 @@ window.CONTENT = {
       media: [
         { type: "video", src: "assets/video/ripple-effect.mp4", poster: "assets/img/ripple/video-poster.jpg", caption: "The Ripple Effect · 0:30", wide: true },
         { type: "image", src: "assets/img/ripple/banner.jpg", alt: "The Ripple Effect banner with the ripple-drop logo over layered blue waves", caption: "Campaign banner", wide: true },
-        { type: "image", src: "assets/img/ripple/logo-mark.jpg", alt: "Ripple-drop logo: a water drop made of concentric ripples", caption: "Logo mark" },
-        { type: "image", src: "assets/img/ripple/logo-wordmark.jpg", alt: "Ripple-drop logo with The Ripple Effect wordmark", caption: "Logo with wordmark" },
+        { type: "image", src: "assets/img/ripple/logo-wordmark.jpg", alt: "Ripple-drop logo with The Ripple Effect wordmark", caption: "Logo" },
+        { type: "image", src: "assets/img/ripple/participant-card.jpg", alt: "Participant holding up the compliment card they received", caption: "A participant with their compliment card" },
       ],
       links: [{ label: "Visit the campaign site", href: "https://pursuingpositivity.wixsite.com/the-ripple-effect" }],
     },
