@@ -11,7 +11,7 @@ window.CONTENT = {
     school: "University of Nebraska–Lincoln",
     // Top of the page: "I make ___" cycles through these words.
     makes: ["campaigns", "video", "design", "copy"],
-    intro: "Creative director for UNL's NSAC team and corporate communications intern at HDR.",
+    intro: "Co-creative director for UNL's NSAC team and corporate communications intern at HDR.",
     email: "davis@sussner.com",
     linkedin: "https://www.linkedin.com/in/davis-sussner-677b80257/",
     instagram: "",  // TODO paste a portfolio Instagram URL if you have one
@@ -21,14 +21,14 @@ window.CONTENT = {
     headshot: "assets/img/about/headshot.jpg",
     // TODO These paragraphs are a starting draft written from your resume. Make them sound like you.
     bio: [
-      "I'm an Advertising and Public Relations major at the University of Nebraska–Lincoln, graduating in May 2027. I grew up in Wayzata, Minnesota, and a Scholastic National Art Award in high school is what pointed me toward a creative career.",
-      "My work spans video, graphic design, photography and campaign strategy. Since May I've been creative director of UNL's team for the AAF National Student Advertising Competition, after spending the 2025–26 season on the creative team for Team 783's national campaign for NFL Playgrounds.",
-      "Right now I'm a corporate communications intern at HDR in Omaha, editing and producing video for the HDR Foundation, cutting podcasts and writing for social, web and internal channels. Before that I interned in marketing at Sussner Design in Minneapolis.",
+      "I'm an Advertising and Public Relations major at the University of Nebraska–Lincoln, graduating in May 2027. I grew up in Plymouth, Minnesota, and a Scholastic National Art Award in high school is what pointed me toward a creative career.",
+      "My work spans video, graphic design, photography and campaign strategy. Since May I've been co-creative director of UNL's team for the AAF National Student Advertising Competition, after spending the 2025–26 season on the creative team for Team 783's national campaign for NFL Playgrounds.",
+      "Right now I'm a corporate communications intern at HDR, working from the Omaha and Lincoln offices. I edit and produce video for the HDR Foundation, cut podcasts and write for social, web and internal channels. Before that I interned in marketing at Sussner Design in Minneapolis.",
     ],
     facts: [
       { label: "Studying", value: "ADPR, UNL '27" },
       { label: "Based in", value: "Lincoln, NE" },
-      { label: "Hometown", value: "Wayzata, MN" },
+      { label: "Hometown", value: "Plymouth, MN" },
       { label: "Tools", value: "Adobe Premiere, Illustrator, Photoshop" },
     ],
   },
@@ -106,21 +106,21 @@ window.CONTENT = {
     {
       id: "hdr",
       title: "HDR Corporate Communications",
-      client: "HDR · Omaha, NE",
+      client: "HDR · Omaha and Lincoln, NE",
       category: "Video",
       year: "2026",
       cover: "assets/img/hdr/hdr-cover.svg",
       showcase: {
         bg: "#ecebe7", ink: "#1e1f1e", word: "HDR",
-        blurb: "Video for the HDR Foundation and the copy behind HDR's “Meet” employee spotlights.",
+        blurb: "Video for the HDR Foundation and the copy behind HDR's employee spotlights on LinkedIn.",
         assets: [
           "https://i.ytimg.com/vi/5NISDiHJ6L0/maxresdefault.jpg",
           "assets/img/hdr/hdr-cover.svg",
-          { text: "Meet Cesar Sandoval, M.S., a project accountant in Pennington, New Jersey. After more than 20 years in the U.S. Marine Corps…", note: "“Meet” spotlight copy" },
-          { text: "Meet Wendy Nero, director of strategic initiatives in Fort Collins, Colorado.", note: "“Meet” spotlight copy" },
+          { text: "Meet Cesar Sandoval, M.S., a project accountant in Pennington, New Jersey. After more than 20 years in the U.S. Marine Corps…", note: "Employee spotlight copy" },
+          { text: "Meet Wendy Nero, director of strategic initiatives in Fort Collins, Colorado.", note: "Employee spotlight copy" },
         ],
       },
-      summary: "Video and copy for HDR, the employee-owned engineering and architecture firm, made as a corporate communications intern. I edit video for the HDR Foundation and HDR's social channels, and write HDR's “Meet” employee spotlight series on LinkedIn.",
+      summary: "Video and copy for HDR, the employee-owned engineering and architecture firm, made as a corporate communications intern. I edit video for the HDR Foundation and HDR's social channels, and write employee spotlights for HDR's LinkedIn.",
       role: "Video editor and copywriter",
       stats: [],
       story: [],
@@ -130,7 +130,7 @@ window.CONTENT = {
       groups: [
         {
           title: "Video",
-          text: "Features for the HDR Foundation and HDR's channels. For the HDR Canada Fund, I made a feature on Pedal Foundation, a Vancouver nonprofit that gives free bikes to people facing financial barriers, told through HDR architect and volunteer Ryan Pendleton. For the Tampa office's employee-led Sustainability Stewards Program, I edited the full YouTube feature and the social cut, plus short-form culture video for LinkedIn.",
+          text: "Features for the HDR Foundation and HDR's channels. For the HDR Canada Fund, I wrote and edited a feature on Pedal Foundation, a Vancouver nonprofit that gives free bikes to people facing financial barriers, told through HDR architect and volunteer Ryan Pendleton. For the Tampa office's employee-led Sustainability Stewards Program, I edited the full YouTube feature and the social cut, plus short-form culture video for LinkedIn.",
           media: [
             { type: "embed", url: "https://www.youtube.com/watch?v=bAb5OEg_LGA", poster: "https://i.ytimg.com/vi/bAb5OEg_LGA/maxresdefault.jpg", caption: "HDR Canada Fund: Pedal Foundation · YouTube · November 2026", wide: true },
             { type: "embed", url: "https://www.youtube.com/watch?v=5NISDiHJ6L0", poster: "https://i.ytimg.com/vi/5NISDiHJ6L0/maxresdefault.jpg", caption: "Our Tampa Sustainability Stewards · YouTube · August 2026", wide: true },
@@ -145,8 +145,8 @@ window.CONTENT = {
           ],
         },
         {
-          title: "“Meet” employee spotlights",
-          text: "I write the copy for HDR's recurring LinkedIn series introducing the people behind the work: veterans, planners, designers and interns, each told through their path to HDR. Open a post to read the full profile.",
+          title: "Employee spotlights",
+          text: "I write the copy for HDR's recurring LinkedIn employee spotlights, introducing the people behind the work: veterans, planners, designers and interns, each told through their path to HDR. Open a post to read the full profile.",
           columns: 3,
           media: [
             { type: "linkedin", urn: "urn:li:ugcPost:7524517980173488129", caption: "Cesar Sandoval · project accountant, Marine veteran", height: 780 },
@@ -160,6 +160,39 @@ window.CONTENT = {
         },
       ],
       links: [{ label: "Watch on YouTube", href: "https://www.youtube.com/watch?v=5NISDiHJ6L0" }],
+    },
+
+    {
+      id: "production-house",
+      title: "Production House",
+      client: "University of Nebraska–Lincoln",
+      category: "Video",
+      year: "2025–26",
+      cover: "assets/img/video/production-house-cover.jpg",
+      showcase: {
+        bg: "#0a0a0a", ink: "#ffffff", word: "Production",
+        blurb: "Shooting and editing features for UNL partners, from campus police to Nebraska farms.",
+        assets: [
+          { src: "assets/img/video/unlpd-hit-and-run.jpg", pos: "left center" },
+          { src: "assets/img/video/production-house-cover.jpg", pos: "center 35%", posM: "left center" },
+          "assets/img/video/orchesis-dance.jpg",
+          { src: "assets/img/video/on-farm-soil.jpg", pos: "center 40%" },
+        ],
+      },
+      summary: "Production House is a University of Nebraska–Lincoln class where students make videos for real clients. I'm a videographer and editor, shooting and editing client projects.",
+      role: "Videographer and editor",
+      stats: [],
+      story: [],
+      media: [
+        { type: "embed", url: "https://youtu.be/ApB388O3MeE", poster: "assets/img/video/on-farm-nitrogen.jpg", caption: "On-Farm Nitrogen Management · built from interviews with Nebraska farmers", wide: true },
+        { type: "embed", url: "https://youtu.be/rFnRGBVKP3M", poster: "assets/img/video/orchesis-dance.jpg", caption: "Orchesis Dance Group · promo for a UNL dance group", wide: true },
+        { type: "embed", url: "https://youtu.be/HEYdGVqnNCU", poster: "assets/img/video/unlpd-hit-and-run.jpg", caption: "UNLPD: Hit and Run · public safety explainer for the University of Nebraska–Lincoln Police Department", wide: true },
+        { type: "video", hidden: true, src: "assets/video/social-sept-7.mp4", poster: "assets/img/video/social-sept-7.jpg", caption: "Social: Labor Day", vertical: true },
+        { type: "video", hidden: true, src: "assets/video/social-oct-7.mp4", poster: "assets/img/video/social-oct-7.jpg", caption: "Social: October", vertical: true },
+        { type: "video", hidden: true, src: "assets/video/social-nov-2.mp4", poster: "assets/img/video/social-nov-2.jpg", caption: "Social: November", vertical: true },
+        { type: "video", hidden: true, src: "assets/video/ending-reel.mp4", poster: "assets/img/video/ending-reel.jpg", caption: "Logo end-card animation" },
+      ],
+      links: [],
     },
 
     {
@@ -199,39 +232,6 @@ window.CONTENT = {
         { type: "image", src: "assets/img/ripple/participant-card.jpg", alt: "Participant holding up the compliment card they received", caption: "A participant with their compliment card" },
       ],
       links: [{ label: "Visit the campaign site", href: "https://pursuingpositivity.wixsite.com/the-ripple-effect" }],
-    },
-
-    {
-      id: "production-house",
-      title: "Production House",
-      client: "Video production",
-      category: "Video",
-      year: "2025",
-      cover: "assets/img/video/production-house-cover.jpg",
-      showcase: {
-        bg: "#0a0a0a", ink: "#ffffff", word: "Production",
-        blurb: "Shooting and editing features for UNL partners, from campus police to Nebraska farms.",
-        assets: [
-          { src: "assets/img/video/unlpd-hit-and-run.jpg", pos: "left center" },
-          { src: "assets/img/video/production-house-cover.jpg", pos: "center 35%", posM: "left center" },
-          "assets/img/video/orchesis-dance.jpg",
-          { src: "assets/img/video/on-farm-soil.jpg", pos: "center 40%" },
-        ],
-      },
-      summary: "Video features produced with Production House.", // TODO describe what Production House is and what you did
-      role: "Videographer and editor",
-      stats: [],
-      story: [],
-      media: [
-        { type: "embed", url: "https://youtu.be/HEYdGVqnNCU", poster: "assets/img/video/unlpd-hit-and-run.jpg", caption: "UNLPD: Hit and Run · public safety explainer for the University of Nebraska–Lincoln Police Department", wide: true },
-        { type: "embed", url: "https://youtu.be/rFnRGBVKP3M", poster: "assets/img/video/orchesis-dance.jpg", caption: "Orchesis Dance Group", wide: true },
-        { type: "embed", url: "https://youtu.be/ApB388O3MeE", poster: "assets/img/video/on-farm-nitrogen.jpg", caption: "On-Farm Nitrogen Management", wide: true },
-        { type: "video", hidden: true, src: "assets/video/social-sept-7.mp4", poster: "assets/img/video/social-sept-7.jpg", caption: "Social: Labor Day", vertical: true },
-        { type: "video", hidden: true, src: "assets/video/social-oct-7.mp4", poster: "assets/img/video/social-oct-7.jpg", caption: "Social: October", vertical: true },
-        { type: "video", hidden: true, src: "assets/video/social-nov-2.mp4", poster: "assets/img/video/social-nov-2.jpg", caption: "Social: November", vertical: true },
-        { type: "video", hidden: true, src: "assets/video/ending-reel.mp4", poster: "assets/img/video/ending-reel.jpg", caption: "Logo end-card animation" },
-      ],
-      links: [],
     },
 
     {
@@ -324,15 +324,15 @@ window.CONTENT = {
   ],
 
   resume: {
-    pdf: "", // TODO add a resume PDF (without your phone number) to assets/docs and put its path here
+    pdf: "assets/docs/davis-sussner-resume.pdf",
     education: [
       { title: "Advertising & Public Relations", org: "University of Nebraska–Lincoln", dates: "Expected May 2027" },
     ],
     experience: [
       {
-        title: "Creative Director", org: "AAF National Student Advertising Competition · University of Nebraska–Lincoln", dates: "May 2026–Present",
+        title: "Co-Creative Director", org: "AAF National Student Advertising Competition · University of Nebraska–Lincoln", dates: "May 2026–Present",
         points: [
-          "Selected to lead the creative team for UNL's next NSAC campaign",
+          "Lead creative team meetings and concepting for UNL's 2026–27 Rocket Mortgage campaign",
         ],
       },
       {
@@ -342,7 +342,7 @@ window.CONTENT = {
         ],
       },
       {
-        title: "Corporate Communications Intern", org: "HDR · Omaha, NE", dates: "May 2026–Present",
+        title: "Corporate Communications Intern", org: "HDR · Omaha and Lincoln, NE", dates: "May 2026–Present",
         points: [
           "Edit and produce video for the HDR Foundation, HDR's employee-funded philanthropy, including the Tampa Sustainability Stewards and HDR Canada Fund Pedal Foundation features",
           "Create employee culture stories, event coverage and short-form social video; ran camera for an architecture event",
@@ -351,17 +351,23 @@ window.CONTENT = {
         ],
       },
       {
+        title: "Videographer & Editor", org: "Production House · University of Nebraska–Lincoln", dates: "2025–Present",
+        points: [
+          "Shoot and edit videos for clients including the UNL Police Department, Orchesis Dance Group and an on-farm nitrogen management series",
+        ],
+      },
+      {
         title: "Marketing Intern", org: "Sussner Design · Minneapolis, MN", dates: "May–Aug 2025",
         points: [
           "Managed email marketing campaigns and optimized content for engagement",
-          "Created written, video and image content for the blog, newsletter, website and social",
+          "Created written, video and image content for the blog, newsletter and website",
           "Helped design customer surveys that led to more targeted marketing",
           "Built a database of marketing assets to speed up campaign work",
         ],
       },
       {
-        title: "Server & Host", org: "Blue Sushi Sake Grill · Lincoln, NE", dates: "Nov 2024–Present",
-        points: ["Keep service calm and personal for large parties during busy shifts"],
+        title: "Server & Host", org: "Blue Sushi Sake Grill · Lincoln, NE", dates: "Nov 2024–Sept 2026",
+        points: ["Kept service calm and personal for large parties during busy shifts"],
       },
       { title: "Laborer", org: "Franklin Press Inc · Plymouth, MN", dates: "2020–2024", points: [] },
     ],

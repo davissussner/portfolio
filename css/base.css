@@ -180,6 +180,12 @@ section + section { border-top: 1px solid var(--line); }
 .lightbox { position: fixed; inset: 0; z-index: 50; background: rgb(0 0 0 / .9); display: grid; place-items: center; padding: 1.25rem; cursor: zoom-out; }
 .lightbox[hidden] { display: none; }
 .lightbox img { max-height: 92vh; width: auto; border-radius: 2px; }
+.lightbox:focus { outline: none; }
+img[data-zoom] { cursor: zoom-in; }
+img[data-zoom]:focus-visible { outline: 3px solid var(--accent); outline-offset: 3px; }
+.noscript { max-width: var(--max-width); margin: 0 auto; padding: 6rem 1.25rem 3rem; }
+.noscript h1 { margin: 0 0 1rem; }
+.noscript a { text-decoration: underline; }
 .card .cover.contain { background: #fff; }
 .card .cover.contain img { object-fit: contain; padding: 8%; }
 

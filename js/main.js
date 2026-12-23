@@ -17,7 +17,12 @@
       const open = $(".nav").classList.toggle("open");
       toggle.setAttribute("aria-expanded", open);
     });
-    document.querySelectorAll(".nav a").forEach((a) => a.addEventListener("click", () => $(".nav").classList.remove("open")));
+    document.querySelectorAll(".nav a").forEach((a) =>
+      a.addEventListener("click", () => {
+        $(".nav").classList.remove("open");
+        toggle.setAttribute("aria-expanded", "false");
+      })
+    );
   }
 
   if ($("#showcase")) renderHome();
@@ -236,17 +241,33 @@
         </a>
       </div>`;
 
-    // Lightbox for images
+    // Lightbox for images: opens with a click, or Enter/Space when an image has keyboard focus.
+    // Escape or a click closes it, and focus goes back to the image that opened it.
     const box = $("#lightbox");
-    document.querySelectorAll("img[data-zoom]").forEach((img) =>
-      img.addEventListener("click", () => {
-        box.querySelector("img").src = img.src;
-        box.querySelector("img").alt = img.alt;
-        box.hidden = false;
-      })
-    );
-    box.addEventListener("click", () => (box.hidden = true));
-    document.addEventListener("keydown", (e) => e.key === "Escape" && (box.hidden = true));
+    let opener = null;
+    const open = (img) => {
+      opener = img;
+      box.querySelector("img").src = img.src;
+      box.querySelector("img").alt = img.alt;
+      box.hidden = false;
+      box.focus();
+    };
+    const close = () => {
+      if (box.hidden) return;
+      box.hidden = true;
+      if (opener) opener.focus();
+    };
+    document.querySelectorAll("img[data-zoom]").forEach((img) => {
+      img.tabIndex = 0;
+      img.setAttribute("role", "button");
+      img.setAttribute("aria-label", `Enlarge image${img.alt ? `: ${img.alt}` : ""}`);
+      img.addEventListener("click", () => open(img));
+      img.addEventListener("keydown", (e) => {
+        if (e.key === "Enter" || e.key === " ") { e.preventDefault(); open(img); }
+      });
+    });
+    box.addEventListener("click", close);
+    document.addEventListener("keydown", (e) => e.key === "Escape" && close());
   }
 
   function bookHtml(b) {
